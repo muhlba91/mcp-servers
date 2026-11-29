@@ -1,0 +1,10 @@
+{
+  "name": "mcp-servers",
+  "description": "the owner's MCP servers",
+  "homepage": "https://github.com/muhlba91/mcp-servers",
+  "repository": "https://github.com/muhlba91/mcp-servers",
+  "license": "AGPL-3.0",
+  "author": {
+    "name": "muhlba91"
+  }
+}

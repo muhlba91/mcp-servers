@@ -1,0 +1,14 @@
+{
+  "name": "muhlba91",
+  "description": "the owner's MCP servers as a Claude Code plugin",
+  "owner": {
+    "name": "muhlba91"
+  },
+  "plugins": [
+    {
+      "name": "mcp-servers",
+      "source": "./plugins/mcp-servers",
+      "description": "the owner's MCP servers"
+    }
+  ]
+}

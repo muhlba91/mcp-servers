@@ -1,0 +1,15 @@
+# MCP Servers
+
+> The owner's MCP servers, defined once and rendered for Claude Code and other agents.
+
+## Start Here
+
+- [`AGENTS.md`](AGENTS.md): layout, boundaries, working rules
+- [`README.md`](README.md): servers, install, adding a server
+
+## Reference
+
+- [`servers.json`](servers.json): the servers
+- [`docs/agents.md`](docs/agents.md): use the servers in Codex and Gemini CLI
+- [`docs/secrets.md`](docs/secrets.md): servers that need a secret
+- [`OPEN-QUESTIONS.md`](OPEN-QUESTIONS.md): undecided points and deferred work
