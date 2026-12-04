@@ -2,7 +2,7 @@
 
 PYTHON       ?= python3
 ACTIONLINT   ?= actionlint
-MARKDOWNLINT ?= markdownlint-cli2
+RUMDL ?= rumdl
 RUFF         ?= ruff
 GITLEAKS     ?= gitleaks
 
@@ -24,8 +24,8 @@ lint-python:  ## ruff on the scripts and tests
 lint-actions:  ## actionlint on the workflows
 	$(ACTIONLINT) $(wildcard .github/workflows/*.yml)
 
-lint-markdown:  ## markdownlint (.markdownlint.yaml)
-	$(MARKDOWNLINT) "**/*.md" "#LICENSE.md" "#.mise" "#node_modules"
+lint-markdown:  ## rumdl (.rumdl.toml)
+	$(RUMDL) check .
 
 render:  ## write the plugin's .mcp.json from servers.json
 	$(PYTHON) -m scripts.render render

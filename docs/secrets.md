@@ -7,6 +7,7 @@ No server in `servers.json` needs a secret yet. This repository is public: a tok
 The secret is read from a store at connect time and never written to a file or exported into the environment of every process.
 
 1. Define the secret in the machine's global fnox config with `env = false`, as `GCP_SOURCE_CREDENTIALS` is. The definition holds the provider and the Vault path, never a value. Each machine has its own config: the Mac's file is managed by chezmoi, the dev VM's by its NixOS configuration, so the entry is added in both.
+
 2. For an HTTP server, point the server's `headersHelper` at a script that prints the headers as JSON, with the token from `fnox get <NAME>`:
 
    ```json
@@ -14,6 +15,7 @@ The secret is read from a store at connect time and never written to a file or e
    ```
 
 3. For a stdio server, start it as `fnox exec -- <command>`, so the secret exists only in that process.
+
 4. Add the new path to `appRoles.dev-infrastructure-<host>.paths` in `assets/repositories/homelab-dev-infrastructure.yml` of github-infrastructure: the role reads `dev-infrastructure/data/gcp-dev-<host>` and the glob `pulumi-*`, not the whole mount. The Mac reads through its own Vault login.
 
 ## Requirements of the Helper

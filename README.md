@@ -89,4 +89,4 @@ python3 -m scripts.render print gemini
 
 ## Development
 
-Tool versions (Python, Node, actionlint, ruff, gitleaks, pre-commit, markdownlint-cli2) are managed with mise: run `mise trust` and `mise install` once, then use `make check` and `make secrets`. Run `pre-commit install --install-hooks -t pre-commit -t commit-msg` for the commit hooks, including the secret scan.
+Tool versions (Python, actionlint, ruff, gitleaks, pre-commit, rumdl) are managed with mise: run `mise trust` and `mise install` once, then use `make check` and `make secrets`. Run `pre-commit install --install-hooks -t pre-commit -t commit-msg` for the commit hooks, including the secret scan.

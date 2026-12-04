@@ -34,12 +34,12 @@ repos:
       - id: ruff-format
   - repo: local
     hooks:
-      - id: markdownlint
-        name: markdownlint
-        entry: make lint-markdown
+      - id: rumdl
+        name: rumdl
+        entry: mise exec -- rumdl check
         language: system
-        pass_filenames: false
-        files: \.md$
+        types: [markdown]
+        exclude: ^(LICENSE|CHANGELOG)\.md$
       - id: render
         name: render
         entry: make render-check

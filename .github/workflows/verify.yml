@@ -33,9 +33,9 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-  markdownlint:
+  rumdl:
     runs-on: ubuntu-latest
-    name: Markdownlint
+    name: Rumdl
 
     steps:
       - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
@@ -44,9 +44,10 @@ jobs:
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
-
-      - run: make lint-markdown
+      - uses: rvben/rumdl@77222b8817202baa27de547c45cc8bc4b3dd0518 # v0.3.10
+        with:
+          version: 0.3.10
+          report-type: annotations
 
   actionlint:
     runs-on: ubuntu-latest
