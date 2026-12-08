@@ -44,7 +44,7 @@ jobs:
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: rvben/rumdl@6c7cb81ec430c6e506b48540d11b0262bb0a0ca8 # v0.4.0
+      - uses: rvben/rumdl@6727796b920b636834dfc08df224ecd27d5a8d9d # v0.4.0
         with:
           version: 0.3.10
           report-type: annotations
