@@ -1,7 +1,13 @@
 {
   "servers": {
-    "flux-schema-catalog": {
-      "url": "https://schemas.fluxoperator.dev/mcp"
+    "ops-read": {
+      "url": "https://proxy.ai.home.muehlbachler.io/toolset/ops-read/mcp"
+    },
+    "dev-read": {
+      "url": "https://proxy.ai.home.muehlbachler.io/toolset/dev-read/mcp"
+    },
+    "dev-write": {
+      "url": "https://proxy.ai.home.muehlbachler.io/toolset/dev-write/mcp"
     }
   }
 }
