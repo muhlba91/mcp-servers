@@ -8,6 +8,12 @@
     },
     "dev-write": {
       "url": "https://proxy.ai.home.muehlbachler.io/toolset/dev-write/mcp"
+    },
+    "home-read": {
+      "url": "https://proxy.ai.home.muehlbachler.io/toolset/home-read/mcp"
+    },
+    "home-write": {
+      "url": "https://proxy.ai.home.muehlbachler.io/toolset/home-write/mcp"
     }
   }
 }

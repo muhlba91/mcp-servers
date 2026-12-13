@@ -31,6 +31,8 @@ This repository contains the owner's MCP servers once in `servers.json`, as a Cl
 | Server | URL | Authentication |
 | --- | --- | --- |
 | `flux-schema-catalog` | `https://schemas.fluxoperator.dev/mcp` | none |
+| `home-read` | `https://proxy.ai.home.muehlbachler.io/toolset/home-read/mcp` | OAuth (LiteLLM) |
+| `home-write` | `https://proxy.ai.home.muehlbachler.io/toolset/home-write/mcp` | OAuth (LiteLLM) |
 
 ## Install
 

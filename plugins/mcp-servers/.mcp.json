@@ -8,6 +8,14 @@
       "type": "http",
       "url": "https://proxy.ai.home.muehlbachler.io/toolset/dev-write/mcp"
     },
+    "home-read": {
+      "type": "http",
+      "url": "https://proxy.ai.home.muehlbachler.io/toolset/home-read/mcp"
+    },
+    "home-write": {
+      "type": "http",
+      "url": "https://proxy.ai.home.muehlbachler.io/toolset/home-write/mcp"
+    },
     "ops-read": {
       "type": "http",
       "url": "https://proxy.ai.home.muehlbachler.io/toolset/ops-read/mcp"
